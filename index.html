@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Математика 8 → 9 клас | Індивідуальна програма підготовки</title>
+  <meta name="description"
+    content="14-денний інтенсивний курс повторення та підготовки з алгебри та геометрії 8 класу перед 9 класом для школярки. Тематичний план, сторінки підручників Бевз та Мерзляк, поради психолога.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Top Navigation Header -->
+  <header class="header">
+    <div class="nav-container">
+      <div class="nav-top-row">
+        <a href="#home" class="logo">
+          <span class="logo-badge">8 → 9 КЛАС</span>
+          <span class="logo-text">Підготовка до 9 класу</span>
+        </a>
+
+        <!-- Roblox Style Gamification Dragon HUD -->
+        <div class="roblox-hud" onclick="window.location.hash='#dragon'"
+          title="Клікни, щоб відкрити Святилище твого Дракона!">
+          <div class="hud-dragon-avatar" id="hud-dragon-avatar">🥚</div>
+          <div class="hud-info">
+            <div class="hud-name-level">
+              <span class="hud-dragon-name" id="hud-dragon-name">Іскра</span>
+              <span class="hud-dragon-lvl" id="hud-dragon-lvl">Рівень 1</span>
+            </div>
+            <div class="hud-xp-bar-wrap">
+              <div class="hud-xp-bar-fill" id="hud-xp-fill" style="width: 15%;"></div>
+            </div>
+          </div>
+          <div class="hud-gems-badge" id="hud-gems-badge">
+            <span class="gem-icon">💎</span>
+            <span id="hud-gems-count">0</span>
+          </div>
+        </div>
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-btn active" data-view="home">🏠 Головна</a></li>
+        <li><a href="#dragon" class="nav-btn dragon-nav-btn" data-view="dragon">🐲 Мій Дракон</a></li>
+        <li><a href="#videos" class="nav-btn" data-view="videos">🎬 Відеотека</a></li>
+        <li><a href="#table" class="nav-btn" data-view="table">📊 Зведена таблиця</a></li>
+        <li><a href="#cheatsheet" class="nav-btn" data-view="cheatsheet">📝 Шпаргалка 9 класу</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main class="main-content">
+
+    <!-- VIEW 1: HOME (Dashboard, Tips, Days Grid) -->
+    <section id="view-home" class="view-section active">
+
+      <!-- Hero Banner -->
+      <div class="hero-card">
+        <div class="hero-tag">✨ Інтенсив-підготовка перед 9 класом</div>
+        <h1 class="hero-title">Математика без стресу: твій успішний старт у 9 класі!</h1>
+        <p class="hero-subtitle">
+          Індивідуальна 14-денна програма (17.08.2026 – 30.08.2026). Усього 1,5–2 години на день за методикою
+          «40+10+40+10», щоб легко відновити пропущений матеріал 8 класу та прийти 1 вересня з повною впевненістю у
+          власних силах!
+        </p>
+
+        <div class="hero-stats-grid">
+          <div class="hero-stat-item">
+            <span class="hero-stat-val">14 днів</span>
+            <span class="hero-stat-label">Щоденні заняття (17.08–30.08)</span>
+          </div>
+          <div class="hero-stat-item">
+            <span class="hero-stat-val">1.5 - 2 год</span>
+            <span class="hero-stat-label">Оптимальний час уроку</span>
+          </div>
+          <div class="hero-stat-item">
+            <span class="hero-stat-val">2 підручники</span>
+            <span class="hero-stat-label">Г. Бевз (2025) та А. Мерзляк (2025)</span>
+          </div>
+          <div class="hero-stat-item">
+            <span class="hero-stat-val" id="hero-completed-count">0 з 14</span>
+            <span class="hero-stat-label">Твій поточний прогрес</span>
+          </div>
+        </div>
+
+        <!-- Official Resources Links -->
+        <div
+          style="margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid rgba(255,255,255,0.2); display: flex; flex-wrap: wrap; gap: 0.65rem; align-items: center;">
+          <span style="font-size: 0.9rem; font-weight: 700; color: rgba(255,255,255,0.95);">📚 Підручники PDF (у папці):</span>
+          <a href="Alhebra-8-klas-Bevz-2025.pdf" target="_blank" rel="noopener noreferrer"
+            style="background: rgba(255,255,255,0.22); color: white; padding: 0.35rem 0.8rem; border-radius: 9999px; text-decoration: none; font-size: 0.82rem; font-weight: 700; transition: background 0.2s; backdrop-filter: blur(4px);">
+            📖 Алгебра Бевз 2025 (PDF) ↗
+          </a>
+          <a href="Heometrija-8-klas-Bevz-2025.pdf" target="_blank" rel="noopener noreferrer"
+            style="background: rgba(255,255,255,0.22); color: white; padding: 0.35rem 0.8rem; border-radius: 9999px; text-decoration: none; font-size: 0.82rem; font-weight: 700; transition: background 0.2s; backdrop-filter: blur(4px);">
+            📏 Геометрія Бевз 2025 (PDF) ↗
+          </a>
+          <a href="Alhebra-8-klas-Merzljak-2025.pdf" target="_blank" rel="noopener noreferrer"
+            style="background: rgba(255,255,255,0.22); color: white; padding: 0.35rem 0.8rem; border-radius: 9999px; text-decoration: none; font-size: 0.82rem; font-weight: 700; transition: background 0.2s; backdrop-filter: blur(4px);">
+            📘 Алгебра Мерзляк 2025 (PDF) ↗
+          </a>
+          <a href="Heometrija-8-klas-Merzljak-2025.pdf" target="_blank" rel="noopener noreferrer"
+            style="background: rgba(255,255,255,0.22); color: white; padding: 0.35rem 0.8rem; border-radius: 9999px; text-decoration: none; font-size: 0.82rem; font-weight: 700; transition: background 0.2s; backdrop-filter: blur(4px);">
+            📐 Геометрія Мерзляк 2025 (PDF) ↗
+          </a>
+          <a href="https://www.youtube.com/@ukrainian-online-school" target="_blank" rel="noopener noreferrer"
+            style="background: rgba(239,68,68,0.35); color: white; padding: 0.35rem 0.8rem; border-radius: 9999px; text-decoration: none; font-size: 0.82rem; font-weight: 700; transition: background 0.2s; backdrop-filter: blur(4px);">
+            ▶️ YouTube ВШО
+          </a>
+          <a href="https://lms.e-school.net.ua/" target="_blank" rel="noopener noreferrer"
+            style="background: rgba(2,132,199,0.35); color: white; padding: 0.35rem 0.8rem; border-radius: 9999px; text-decoration: none; font-size: 0.82rem; font-weight: 700; transition: background 0.2s; backdrop-filter: blur(4px);">
+            💻 LMS ВШО
+          </a>
+        </div>
+      </div>
+
+      <!-- Roblox Style Dragon Companion Live Banner -->
+      <div class="dragon-home-card" onclick="window.location.hash='#dragon'">
+        <div class="dragon-home-left">
+          <div class="dragon-home-avatar" id="home-dragon-avatar">🥚</div>
+          <div>
+            <div style="display:flex; align-items:center; gap:0.5rem; margin-bottom:0.25rem;">
+              <span class="dragon-tag-badge" id="home-dragon-badge">Твій Дракон-Компаньйон</span>
+              <span class="dragon-level-pill" id="home-dragon-level">Рівень 1</span>
+            </div>
+            <h3 class="dragon-home-name" id="home-dragon-title">Іскра • Драконяче Яйце</h3>
+            <p class="dragon-home-quote" id="home-dragon-quote">
+              «Привіт! Розв'язуй завдання та дивись уроки, щоб нагодувати мене магічними кристалами знань і допомогти
+              вирости у вогняного дракона! 🔥»
+            </p>
+          </div>
+        </div>
+
+        <div class="dragon-home-right">
+          <div class="dragon-xp-stat">
+            <div
+              style="display:flex; justify-content:space-between; font-size:0.85rem; font-weight:700; color:white; margin-bottom:0.35rem;">
+              <span>Досвід Еволюції (XP)</span>
+              <span id="home-dragon-xp-text">0 / 100 XP</span>
+            </div>
+            <div class="dragon-xp-bar">
+              <div class="dragon-xp-fill" id="home-dragon-xp-fill" style="width: 0%;"></div>
+            </div>
+          </div>
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:1rem;">
+            <div class="dragon-gems-counter">
+              <span>💎</span>
+              <span id="home-dragon-gems">0 Кристалів</span>
+            </div>
+            <a href="#dragon" class="btn-dragon-sanctuary">
+              🏰 У Святилище Дракона →
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pedagogical & Psychological Tips Section -->
+      <div class="section-header">
+        <h2 class="section-title">💖 Поради для комфортного навчання та настрою</h2>
+        <p class="section-desc">Як побудувати заняття дівчинці 14 років, щоб отримати максимальну користь і зберегти
+          радість від навчання:</p>
+      </div>
+
+      <div class="tips-grid">
+        <div class="tip-card">
+          <span class="tip-icon">⏳</span>
+          <h3 class="tip-title">Правило двох блоків (40+10+40+10)</h3>
+          <p class="tip-text">
+            Не сидіть 2 години поспіль! Перші 40 хв — активна теорія та 2–3 легкі приклади. Далі 10 хв перерви (чай,
+            фрукти, розминка). Другі 40 хв — закріплення та цікава задача. Останні 10 хв — підсумок і похвала.
+          </p>
+        </div>
+
+        <div class="tip-card">
+          <span class="tip-icon">🌈</span>
+          <h3 class="tip-title">Кольорові конспекти (Sketchnoting)</h3>
+          <p class="tip-text">
+            Математика — це красиво! Використовуйте кольорові маркери та стікери: однакові знаменники виділяйте одним
+            кольором, корені — іншим, рівні кути в геометрії — яскравими позначками. Це знімає страх перед формулами.
+          </p>
+        </div>
+
+        <div class="tip-card">
+          <span class="tip-icon">🤝</span>
+          <h3 class="tip-title">«Я показую → Разом → Ти сама»</h3>
+          <p class="tip-text">
+            Перший приклад викладач пояснює вголос. Другий приклад учениця диктує і коментує, а викладач пише. Третій
+            приклад дівчинка розв'язує сама. Це повністю прибирає страх «чистого аркуша».
+          </p>
+        </div>
+
+        <div class="tip-card">
+          <span class="tip-icon">💡</span>
+          <h3 class="tip-title">Помилка — це друг, а не ворог</h3>
+          <p class="tip-text">
+            Ніколи не кажемо «це неправильно». Запитуємо з усмішкою: «Поглянь на цей рядок: чи все безпечно зі
+            знаками?». Коли дитина сама знаходить неточність, її впевненість зростає вдвічі.
+          </p>
+        </div>
+
+        <div class="tip-card">
+          <span class="tip-icon">🎨</span>
+          <h3 class="tip-title">Зв'язок із життям та естетикою</h3>
+          <p class="tip-text">
+            У 14 років дівчата цікавляться дизайном, фотографією, архітектурою. Пояснюйте подібність через масштабування
+            фото у соцмережах, теорему Піфагора — через діагональ смартфона, паралелограми — через дизайн меблів.
+          </p>
+        </div>
+
+        <div class="tip-card">
+          <span class="tip-icon">🌟</span>
+          <h3 class="tip-title">Фіксація щоденного успіху</h3>
+          <p class="tip-text">
+            Кожне заняття завершуйте запитанням: «Яку круту фішку ти сьогодні опанувала?». Обов'язково відмічайте
+            галочкою пройдений день у цій програмі!
+          </p>
+        </div>
+      </div>
+
+      <!-- Days Cards Grid Filter & Header -->
+      <div class="section-header" style="margin-top: 2rem;">
+        <h2 class="section-title">📅 Програма занять по днях (17.08 – 30.08)</h2>
+        <p class="section-desc">Обирай потрібний день, щоб перейти до конспекту, формул, сторінок підручників та
+          практики:</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-group">
+          <button class="filter-btn active" data-filter="all">Всі дні (14)</button>
+          <button class="filter-btn" data-filter="algebra">📐 Алгебра (7)</button>
+          <button class="filter-btn" data-filter="geometry">📏 Геометрія (6)</button>
+          <button class="filter-btn" data-filter="complex">🏆 Фінал (1)</button>
+        </div>
+        <div style="font-size:0.85rem; color:var(--text-muted);">
+          Натисни на картку, щоб відкрити день
+        </div>
+      </div>
+
+      <div id="days-grid-container" class="days-grid">
+        <!-- Injected via JavaScript -->
+      </div>
+    </section>
+
+    <!-- VIEW 1.5: DRAGON SANCTUARY (Roblox Math Quest) -->
+    <section id="view-dragon" class="view-section">
+      <div class="section-header">
+        <h1 class="section-title">🐲 Святилище Дракона Знань (Roblox Math Quest)</h1>
+        <p class="section-desc">Твій персональний магічний супутник! Розв'язуй задачі, переглядай відеоуроки та проходь
+          дні підготовки, щоб заробляти магічні кристали 💎, підвищувати рівень досвіду (XP) та виростити Легендарного
+          Володаря Математики 9 класу!</p>
+      </div>
+
+      <div id="dragon-sanctuary-container">
+        <!-- Injected dynamically via JavaScript -->
+      </div>
+    </section>
+
+    <!-- VIEW 2: DAY DETAIL VIEW -->
+    <section id="view-day" class="view-section">
+      <div id="day-detail-container">
+        <!-- Injected dynamically via JS -->
+      </div>
+    </section>
+
+    <!-- VIEW 2.5: VIDEO LIBRARY -->
+    <section id="view-videos" class="view-section">
+      <div class="section-header">
+        <h1 class="section-title">🎬 Відеотека: Відеоуроки 8 класу за темами</h1>
+        <p class="section-desc">Добірка найкращих відеоуроків від Всеукраїнської школи онлайн та провідних вчителів
+          України за всіма 14 темами курсу. Натискай на будь-який урок для перегляду прямо на сайті або відкривай на
+          YouTube чи LMS ВШО.</p>
+      </div>
+
+      <!-- Video Filter Tabs -->
+      <div class="filter-tabs" style="margin-bottom: 1.5rem;">
+        <button class="filter-btn active" data-vid-filter="all">Всі відеоуроки</button>
+        <button class="filter-btn" data-vid-filter="algebra">📐 Алгебра (Теми 1–3, 6–9)</button>
+        <button class="filter-btn" data-vid-filter="geometry">📏 Геометрія (Теми 4–5, 10–13)</button>
+        <button class="filter-btn" data-vid-filter="complex">🏆 Підсумкове повторення (Тема 14)</button>
+      </div>
+
+      <div id="video-library-container" class="video-library-grid">
+        <!-- Injected via JavaScript -->
+      </div>
+    </section>
+
+    <!-- VIEW 3: SUMMARY TABLE -->
+    <section id="view-table" class="view-section">
+      <div class="section-header">
+        <h1 class="section-title">📊 Зведена таблиця програми підготовки до 9 класу</h1>
+        <p class="section-desc">Повний тематичний план з прив'язкою до сторінок підручників Бевз (2025) та Мерзляк
+          (2025) та відеоуроків:</p>
+      </div>
+
+      <div class="table-responsive">
+        <table class="summary-table">
+          <thead>
+            <tr>
+              <th>День / Дата</th>
+              <th>Предмет</th>
+              <th>Тема заняття</th>
+              <th>Г. Бевз (2025)</th>
+              <th>А. Мерзляк (2025)</th>
+              <th>Відеоуроки</th>
+              <th>Статус</th>
+            </tr>
+          </thead>
+          <tbody id="summary-table-body">
+            <!-- Injected via JavaScript -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- VIEW 4: FORMULA CHEAT SHEET -->
+    <section id="view-cheatsheet" class="view-section">
+      <div class="section-header">
+        <h1 class="section-title">📝 Шпаргалка впевненості 9-класниці</h1>
+        <p class="section-desc">Усі головні формули та правила 8 класу на одному аркуші. Збережи собі на перший місяць
+          навчання!</p>
+      </div>
+
+      <div class="cheat-grid">
+        <div class="cheat-card">
+          <h3 class="cheat-title">1. Формули скороченого множення (ФСМ)</h3>
+          <div class="formula-box">
+            • a² - b² = (a - b)(a + b)<br>
+            • (a + b)² = a² + 2ab + b²<br>
+            • (a - b)² = a² - 2ab + b²<br>
+            • a⁻ⁿ = 1 / aⁿ; a⁰ = 1
+          </div>
+        </div>
+
+        <div class="cheat-card">
+          <h3 class="cheat-title">2. Квадратні корені (Радикали)</h3>
+          <div class="formula-box">
+            • (√a)² = a (a ≥ 0)<br>
+            • √(a²) = |a|<br>
+            • √(a · b) = √a · √b<br>
+            • √(a / b) = √a / √b<br>
+            • k / √a = (k√a) / a
+          </div>
+        </div>
+
+        <div class="cheat-card">
+          <h3 class="cheat-title">3. Квадратні рівняння</h3>
+          <div class="formula-box">
+            ax² + bx + c = 0<br>
+            • D = b² - 4ac<br>
+            • x₁,₂ = (-b ± √D) / (2a)<br>
+            • Вієт: x₁ + x₂ = -p, x₁ · x₂ = q<br>
+            • Розклад: ax² + bx + c = a(x - x₁)(x - x₂)
+          </div>
+        </div>
+
+        <div class="cheat-card">
+          <h3 class="cheat-title">4. Теорема Піфагора</h3>
+          <div class="formula-box">
+            Прямокутний трикутник:<br>
+            • c² = a² + b² => c = √(a² + b²)<br>
+            • a = √(c² - b²)<br>
+            • Трійки: 3-4-5, 5-12-13, 8-15-17
+          </div>
+        </div>
+
+        <div class="cheat-card">
+          <h3 class="cheat-title">5. Тригонометрія гострого кута</h3>
+          <div class="formula-box">
+            • sin α = a/c (протилежний / гіпотенуза)<br>
+            • cos α = b/c (прилеглий / гіпотенуза)<br>
+            • tg α = a/b = sin α / cos α<br>
+            • sin² α + cos² α = 1<br>
+            • sin 30° = 1/2; tg 45° = 1; cos 60° = 1/2
+          </div>
+        </div>
+
+        <div class="cheat-card">
+          <h3 class="cheat-title">6. Формули площ многокутників</h3>
+          <div class="formula-box">
+            • S_прямокутника = a · b<br>
+            • S_квадрата = a² = 1/2 d²<br>
+            • S_трикутника = 1/2 a · h_a = 1/2 a · b<br>
+            • S_паралелограма = a · h_a<br>
+            • S_ромба = 1/2 d₁ · d₂<br>
+            • S_трапеції = ((a + b) / 2) · h = m · h
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 5: ADMIN PANEL -->
+    <section id="view-admin" class="view-section">
+      <div class="section-header"
+        style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:1rem;">
+        <div>
+          <h1 class="section-title">⚙️ Панель адміністратора: Керування відео та LMS</h1>
+          <p class="section-desc">Тут ви можете змінювати посилання на відеоуроки та сторінки платформи LMS для кожного
+            з 14 днів, додавати необмежену кількість нових відео або видаляти зайві. Усі зміни автоматично зберігаються
+            в браузері та миттєво відображаються на всіх сторінках сайту!</p>
+        </div>
+        <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+          <button class="btn-secondary" onclick="exportLinksConfig()"
+            title="Завантажити резервну копію конфігурації у JSON">📥 Експорт JSON</button>
+          <button class="btn-secondary" onclick="importLinksPrompt()" title="Завантажити конфігурацію з JSON">📤 Імпорт
+            JSON</button>
+          <button class="btn-secondary" style="color:#b91c1c; border-color:#fca5a5;" onclick="resetAllLinksToDefault()"
+            title="Скинути всі посилання до початкового стану">🔄 Скинути до стандартних</button>
+        </div>
+      </div>
+
+      <div id="admin-toast-banner" class="admin-toast-banner"></div>
+
+      <!-- Quick Day Selector for Admin -->
+      <div class="admin-day-selector" id="admin-day-tabs">
+        <!-- Injected dynamically via JavaScript -->
+      </div>
+
+      <!-- Admin Editor Container -->
+      <div id="admin-editor-container" class="admin-editor-container">
+        <!-- Injected dynamically via JavaScript -->
+      </div>
+    </section>
+
+    <!-- Floating Slide-out Textbook Drawer (Right Side) -->
+    <aside class="textbook-drawer" id="textbook-drawer" aria-label="Онлайн-підручники з математики">
+      <div class="drawer-handle" id="drawer-handle" title="Наведи або натисни, щоб відкрити підручники онлайн">
+        <span class="drawer-handle-icon">📚</span>
+        <span class="drawer-handle-text">Підручники онлайн</span>
+        <span class="drawer-handle-arrow">◀</span>
+      </div>
+
+      <div class="drawer-content">
+        <div class="drawer-header">
+          <div class="drawer-title-wrap">
+            <span class="drawer-badge">Онлайн-бібліотека</span>
+            <h3 class="drawer-title">📖 Підручники з математики</h3>
+          </div>
+          <button class="drawer-close-btn" id="drawer-close-btn" aria-label="Закрити панель">✕</button>
+        </div>
+
+        <p class="drawer-subtitle">
+          Натискай на підручник, щоб відкрити його для читання у новій вкладці браузера:
+        </p>
+
+        <div class="drawer-books-list">
+          <!-- Book 1: Алгебра 8 Бевз 2025 PDF -->
+          <a href="Alhebra-8-klas-Bevz-2025.pdf" target="_blank" rel="noopener noreferrer"
+            class="drawer-book-card algebra">
+            <div class="drawer-book-icon">📐</div>
+            <div class="drawer-book-info">
+              <div class="drawer-book-tag algebra">Алгебра • 8 клас (PDF у папці)</div>
+              <div class="drawer-book-name">Г. П. Бевз, В. Г. Бевз (2025)</div>
+              <div class="drawer-book-meta">Повний підручник • 15 МБ</div>
+            </div>
+            <span class="drawer-book-action">Відкрити PDF ↗</span>
+          </a>
+
+          <!-- Book 2: Геометрія 8 Бевз 2025 PDF -->
+          <a href="Heometrija-8-klas-Bevz-2025.pdf" target="_blank" rel="noopener noreferrer"
+            class="drawer-book-card geometry">
+            <div class="drawer-book-icon">📏</div>
+            <div class="drawer-book-info">
+              <div class="drawer-book-tag geometry">Геометрія • 8 клас (PDF у папці)</div>
+              <div class="drawer-book-name">Г. П. Бевз, В. Г. Бевз (2025)</div>
+              <div class="drawer-book-meta">Повний підручник • 13 МБ</div>
+            </div>
+            <span class="drawer-book-action">Відкрити PDF ↗</span>
+          </a>
+
+          <!-- Book 3: Алгебра 8 Мерзляк 2025 PDF -->
+          <a href="Alhebra-8-klas-Merzljak-2025.pdf" target="_blank" rel="noopener noreferrer"
+            class="drawer-book-card algebra">
+            <div class="drawer-book-icon">📘</div>
+            <div class="drawer-book-info">
+              <div class="drawer-book-tag algebra">Алгебра • 8 клас (PDF у папці)</div>
+              <div class="drawer-book-name">А. Г. Мерзляк, В. Б. Полонський (2025)</div>
+              <div class="drawer-book-meta">Повний підручник • 70 МБ</div>
+            </div>
+            <span class="drawer-book-action">Відкрити PDF ↗</span>
+          </a>
+
+          <!-- Book 4: Геометрія 8 Мерзляк 2025 PDF -->
+          <a href="Heometrija-8-klas-Merzljak-2025.pdf" target="_blank" rel="noopener noreferrer"
+            class="drawer-book-card geometry">
+            <div class="drawer-book-icon">📐</div>
+            <div class="drawer-book-info">
+              <div class="drawer-book-tag geometry">Геометрія • 8 клас (PDF у папці)</div>
+              <div class="drawer-book-name">А. Г. Мерзляк, В. Б. Полонський (2025)</div>
+              <div class="drawer-book-meta">Повний підручник • 69 МБ</div>
+            </div>
+            <span class="drawer-book-action">Відкрити PDF ↗</span>
+          </a>
+
+          <!-- Book 5: Алгебра 9 Бевз -->
+          <a href="https://pidruchnyk.com.ua/996-algebra-9-klas-bevz-2017.html" target="_blank" rel="noopener noreferrer"
+            class="drawer-book-card future">
+            <div class="drawer-book-icon">🎯</div>
+            <div class="drawer-book-info">
+              <div class="drawer-book-tag future">Алгебра • 9 клас (Онлайн)</div>
+              <div class="drawer-book-name">Г. П. Бевз, В. Г. Бевз</div>
+              <div class="drawer-book-meta">Для 9 класу з 1 вересня</div>
+            </div>
+            <span class="drawer-book-action">Читати ↗</span>
+          </a>
+
+          <!-- Book 6: Геометрія 9 Бевз -->
+          <a href="https://pidruchnyk.com.ua/987-geometriya-9-klas-bevz-2017.html" target="_blank" rel="noopener noreferrer"
+            class="drawer-book-card future">
+            <div class="drawer-book-icon">✨</div>
+            <div class="drawer-book-info">
+              <div class="drawer-book-tag future">Геометрія • 9 клас (Онлайн)</div>
+              <div class="drawer-book-name">Г. П. Бевз, В. Г. Бевз, Н. Г. Владімірова</div>
+              <div class="drawer-book-meta">Для 9 класу з 1 вересня</div>
+            </div>
+            <span class="drawer-book-action">Читати ↗</span>
+          </a>
+
+          <!-- Book 7: IMZO Official -->
+          <a href="https://lib.imzo.gov.ua/navchalno-metodichn-posbniki/elektronn-vers-pdruchnikv/8-klas/" target="_blank"
+            rel="noopener noreferrer" class="drawer-book-card imzo">
+            <div class="drawer-book-icon">🏛️</div>
+            <div class="drawer-book-info">
+              <div class="drawer-book-tag imzo">Офіційний портал МОН</div>
+              <div class="drawer-book-name">Електронна бібліотека ІМЗО</div>
+              <div class="drawer-book-meta">Всі підручники 8 класу (PDF)</div>
+            </div>
+            <span class="drawer-book-action">Перейти ↗</span>
+          </a>
+        </div>
+
+        <div class="drawer-footer">
+          <span>💡 Усі підручники відкриваються в окремій вкладці браузера, щоб не переривати заняття.</span>
+        </div>
+      </div>
+    </aside>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p><strong>MathPrep 8 → 9</strong> • Програма індивідуальної підготовки для Вероніки • Серпень 2026 р. <a
+        href="#admin/mathprep" style="color:inherit; text-decoration:none; opacity:0.25; margin-left:0.5rem;"
+        title="Адміністрування (admin/mathprep)">⚙️</a></p>
+    <p style="margin-top:0.35rem; font-size:0.8rem; opacity:0.8;">Розроблено на основі чинних підручників алгебри та
+      геометрії 8 класу (Г. П. Бевз 2025, А. Г. Мерзляк 2025).</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
